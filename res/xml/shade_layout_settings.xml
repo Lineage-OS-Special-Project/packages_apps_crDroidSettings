@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-FileCopyrightText: LOSP Android Project
      SPDX-License-Identifier: Apache-2.0
 -->
 <PreferenceScreen
@@ -8,11 +8,11 @@
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
     android:title="@string/shade_layout_title">
 
-    <com.crdroid.settings.preferences.ShadeLayoutPreference
+    <com.losp.settings.preferences.ShadeLayoutPreference
         android:key="qs_dual_shade"
         android:title="@string/shade_layout_title" />
 
-    <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
+    <com.losp.settings.preferences.SystemSettingSeekBarPreference
         android:key="qs_dual_shade_swipe_area"
         android:icon="@drawable/ic_qs_tile"
         android:title="@string/shade_layout_split_area_title"
