@@ -110,12 +110,19 @@
         android:summary="@string/floating_rotation_button_summary"
         android:defaultValue="true" />
 
-    <!-- System leak detection -->
-    <com.losp.settings.preferences.SystemPropertySwitchPreference
-        android:key="persist.sys.losp.fdtrack"
-        android:icon="@drawable/ic_memory"
-        android:title="@string/fdtrack_title"
-        android:summary="@string/fdtrack_summary"
-        android:defaultValue="false" />
+    <!-- Debugging -->
+    <PreferenceCategory
+        android:key="debugging_category"
+        android:title="@string/debugging_category">
+
+        <!-- System leak detection -->
+        <com.losp.settings.preferences.SystemPropertySwitchPreference
+            android:key="persist.sys.losp.fdtrack"
+            android:icon="@drawable/ic_memory"
+            android:title="@string/fdtrack_title"
+            android:summary="@string/fdtrack_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
 
 </PreferenceScreen>
