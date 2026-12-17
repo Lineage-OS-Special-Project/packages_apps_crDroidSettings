@@ -1187,7 +1187,7 @@ A small donation helps keep this project alive and improving. You can dismiss th
 
     <!-- System leak detection -->
     <string name="fdtrack_title">System leak detection</string>
-    <string name="fdtrack_summary">For testers. Restarts the system with a crash report if a file leak is found. Takes effect after reboot</string>
+    <string name="fdtrack_summary">For testers. Watches the system for file and binder leaks. A file leak restarts the system with a crash report. Takes effect after reboot</string>
 
     <!-- Captive portal -->
     <string name="captive_portal_title">Connectivity check</string>
